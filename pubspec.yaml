@@ -1,0 +1,38 @@
+name: pulsechat_2027
+description: AI-Assisted Secure Mobile Messenger Capstone Project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Cloud Auth & Real-time Database
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+
+  # Local Offline Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Hardware Integrations (Camera & Fingerprint/FaceID)
+  image_picker: ^1.1.2
+  local_auth: ^2.3.0
+
+  # 2027 AI Smart Reply Integration
+  google_generative_ai: ^0.4.6
+
+  # UI Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
