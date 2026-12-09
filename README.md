@@ -6,7 +6,7 @@ A real-time, offline-first mobile messaging application inspired by WhatsApp, en
 ---
 
 ## 🔗 Project Deliverables
-* **Live Website / Web Build:** 
+* **Live Website / Web Build:** https://priyanshu-code7.github.io/AI-Assisted-WhatsApp-Clone/
 * **Video Walkthrough Demo:** 
 * **Android Test Build (`.apk`):** Available under the [Releases](../../releases) tab of this repository.
 
