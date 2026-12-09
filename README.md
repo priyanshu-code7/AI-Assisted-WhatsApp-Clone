@@ -13,15 +13,15 @@ A real-time, offline-first mobile messaging application inspired by WhatsApp, en
 ## 📸 App Screenshots
 
 ### 1. Login & Biometric Authentication
-![Login Screen](login.png)<img width="1192" height="756" alt="pulse202chat" src="https://github.com/user-attachments/assets/9ac105aa-7244-45fd-9613-9608d131007d" />
+![Login Screen]<img width="1192" height="756" alt="pulse202chat" src="https://github.com/user-attachments/assets/9ac105aa-7244-45fd-9613-9608d131007d" />
 
 
 ### 2. Real-Time Chat & AI Smart Replies
-![Chat Room](chat.png)<img width="1344" height="661" alt="image_8351e958" src="https://github.com/user-attachments/assets/c1633afb-bb56-40d8-a346-93d9d7aa534f" />
+![Chat Room]<img width="1344" height="661" alt="image_8351e958" src="https://github.com/user-attachments/assets/c1633afb-bb56-40d8-a346-93d9d7aa534f" />
 
 
 ### 3. Profile, Updates & Offline Sync Settings
-![Settings Screen](settings.png)<img width="1344" height="671" alt="setting" src="https://github.com/user-attachments/assets/bca2da45-4253-4f7f-92fa-94b4167281b8" />
+![Settings Screen]<img width="1344" height="671" alt="setting" src="https://github.com/user-attachments/assets/bca2da45-4253-4f7f-92fa-94b4167281b8" />
 
 
 ---
