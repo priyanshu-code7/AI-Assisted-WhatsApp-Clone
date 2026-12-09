@@ -6,8 +6,8 @@ A real-time, offline-first mobile messaging application inspired by WhatsApp, en
 ---
 
 ## 🔗 Project Deliverables
-* **Live Website / Web Build:** `[Insert your Vercel / Firebase Hosting / GitHub Pages URL here]`
-* **Video Walkthrough Demo:** `[Insert your Google Drive / YouTube Unlisted Video Link here]`
+* **Live Website / Web Build:** 
+* **Video Walkthrough Demo:** 
 * **Android Test Build (`.apk`):** Available under the [Releases](../../releases) tab of this repository.
 
 ## 📸 App Screenshots
