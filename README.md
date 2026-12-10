@@ -21,7 +21,8 @@ A real-time, offline-first mobile messaging application inspired by WhatsApp, en
 
 
 ### 3. Profile, Updates & Offline Sync Settings
-![Settings Screen]<img width="1344" height="671" alt="setting" src="https://github.com/user-attachments/assets/bca2da45-4253-4f7f-92fa-94b4167281b8" />
+![Settings Screen]<img width="1344" height="674" alt="pulse2027 good" src="https://github.com/user-attachments/assets/cc364658-b746-40b3-9479-5945be334715" />
+
 
 
 ---
